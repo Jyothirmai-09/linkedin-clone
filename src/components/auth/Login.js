@@ -26,6 +26,7 @@ const Login = () => {
     <div className="login-page">
       <div className="login-card">
         <div className="login-header">
+          <p className="tagline">Signup & Login fully functional | Remaining features in progress.</p>
           <h1>Sign in</h1>
           <p>Stay updated on your professional world</p>
         </div>

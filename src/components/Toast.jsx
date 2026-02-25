@@ -20,7 +20,6 @@ const Toast = ({ message, show, onClose }) => {
   );
 };
 
-// ToastContainer - handles multiple toasts stacked vertically
 export const ToastContainer = ({ toasts, removeToast }) => {
   if (!toasts || toasts.length === 0) return null;
 

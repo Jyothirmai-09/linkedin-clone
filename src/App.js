@@ -28,7 +28,7 @@ const MainLayout = () => {
 };
 
 const AppRoutes = () => {
-  const { loading, currentUser } = useAuth();
+  const { loading } = useAuth();
 
   // Show nothing while loading to prevent premature renders
   if (loading) {
@@ -37,11 +37,9 @@ const AppRoutes = () => {
 
   return (
     <Routes>
-      {/* Public routes - no layout */}
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
       
-      {/* Protected routes - with main layout */}
       <Route element={<ProtectedRoute><MainLayout /></ProtectedRoute>}>
         <Route path="/" element={<Navigate to="/feed" />} />
         <Route path="/feed" element={<Feed />} />

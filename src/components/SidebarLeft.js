@@ -1,21 +1,16 @@
 import React from 'react';
 import { useAuth } from '../context/AuthContext';
-import { FaEye, FaBookmark } from 'react-icons/fa';
 import './SidebarLeft.css';
 
 const SidebarLeft = () => {
   const { currentUser } = useAuth();
 
-  // Default profile photo if user doesn't have one
   const defaultPhoto = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230a66c2'%3E%3Cpath d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/%3E%3C/svg%3E";
   
-  // Get user display name or email
   const userName = currentUser?.displayName || currentUser?.email?.split('@')[0] || 'User';
-  const firstName = userName.split(' ')[0];
   const userEmail = currentUser?.email || '';
   const userPhoto = currentUser?.photoURL || defaultPhoto;
 
-  // Dummy network connections data
   const dummyConnections = [
     { id: 1, name: 'Jane Smith', headline: 'Product Manager at TechCorp', photo: 'https://via.placeholder.com/40' },
     { id: 2, name: 'Mike Johnson', headline: 'UX Designer at StartupXYZ', photo: 'https://via.placeholder.com/40' },

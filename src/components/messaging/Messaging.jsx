@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react';
 import { ToastContainer } from '../Toast';
 import './Messaging.css';
 
-// Dummy conversation data
 const dummyConversations = [
   {
     id: 1,
@@ -77,25 +76,21 @@ const Messaging = () => {
   const [toasts, setToasts] = useState([]);
   const messagesEndRef = useRef(null);
 
-  // Show toast notification
   const showToast = (message) => {
     const id = Date.now();
     setToasts((prev) => [...prev, { id, message }]);
   };
 
-  // Remove toast notification
   const removeToast = (id) => {
     setToasts((prev) => prev.filter((toast) => toast.id !== id));
   };
 
-  // Scroll to bottom of messages
   useEffect(() => {
     if (messagesEndRef.current) {
       messagesEndRef.current.scrollIntoView({ behavior: 'smooth' });
     }
   }, [selectedConversation?.messages]);
 
-  // Handle sending message
   const handleSendMessage = () => {
     if (messageInput.trim() && selectedConversation) {
       const newMessage = {
@@ -124,7 +119,6 @@ const Messaging = () => {
     }
   };
 
-  // Handle pressing Enter to send
   const handleKeyPress = (e) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
@@ -132,7 +126,6 @@ const Messaging = () => {
     }
   };
 
-  // Filter conversations by search query
   const filteredConversations = conversations.filter((conv) =>
     conv.name.toLowerCase().includes(searchQuery.toLowerCase())
   );

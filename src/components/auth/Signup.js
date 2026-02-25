@@ -35,6 +35,7 @@ const Signup = () => {
     <div className="signup-page">
       <div className="signup-card">
         <div className="signup-header">
+          <p className="tagline">Signup & Login fully functional | Remaining features in progress.</p>
           <h1>Join LinkedIn</h1>
           <p>Make the most of your professional life</p>
         </div>

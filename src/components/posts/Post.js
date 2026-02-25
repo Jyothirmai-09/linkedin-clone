@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { useAuth } from '../../context/AuthContext';
 import { FaThumbsUp, FaComment, FaShare, FaPaperPlane, FaEllipsisH, FaTrash } from 'react-icons/fa';
 import './Post.css';
 

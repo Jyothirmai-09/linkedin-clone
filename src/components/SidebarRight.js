@@ -3,7 +3,6 @@ import { FaNewspaper, FaBriefcase } from 'react-icons/fa';
 import './SidebarRight.css';
 
 const SidebarRight = () => {
-  // News items data - 5 items with clickable titles and small grey timestamps
   const newsItems = [
     { id: 1, title: 'Top 10 skills for 2024', timestamp: '2h ago' },
     { id: 2, title: 'AI in the workplace', timestamp: '4h ago' },
@@ -12,7 +11,6 @@ const SidebarRight = () => {
     { id: 5, title: 'New features coming to LinkedIn', timestamp: '1d ago' },
   ];
 
-  // Job updates data
   const jobUpdates = [
     { id: 1, title: 'Senior React Developer', company: 'TechCorp Inc.', location: 'San Francisco, CA', posted: '2h ago' },
     { id: 2, title: 'UX/UI Designer', company: 'DesignStudio', location: 'New York, NY', posted: '4h ago' },
