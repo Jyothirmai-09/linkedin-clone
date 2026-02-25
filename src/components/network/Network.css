@@ -1,0 +1,501 @@
+/* Network Page Wrapper - Full page background */
+.network-page {
+  background-color: #f3f2ef;
+  min-height: 100vh;
+  padding-top: 24px;
+}
+
+/* Network Container - 3-column Grid Layout like LinkedIn */
+.network-container {
+  display: grid;
+  grid-template-columns: 225px 1fr 300px;
+  gap: 24px;
+  max-width: 1128px;
+  margin: 24px auto;
+  padding: 0 16px;
+  min-height: 100vh;
+}
+
+.network-left {
+  width: 225px;
+  position: sticky;
+  top: 72px;
+  height: fit-content;
+}
+
+.network-center {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.network-right {
+  width: 300px;
+  position: sticky;
+  top: 72px;
+  height: fit-content;
+}
+
+/* Left Sidebar - Manage My Network Card */
+.manage-network-card {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  margin-bottom: 8px;
+}
+
+.manage-network-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.manage-network-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.manage-network-menu li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.9);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.manage-network-menu li:hover {
+  background-color: #f3f2ef;
+}
+
+.manage-network-menu li svg {
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.manage-network-menu li span {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+/* Profile Summary Card - Under Menu */
+.profile-card {
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  margin-top: 16px;
+  padding: 16px;
+  text-align: center;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.profile-background {
+  height: 35px;
+  background: linear-gradient(90deg, #0077b5, #005885);
+  margin: -16px -16px 0;
+}
+
+.profile-card-content {
+  padding: 0 4px;
+  text-align: center;
+}
+
+.profile-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  background-color: #fff;
+  margin-top: -40px;
+  margin-bottom: 8px;
+}
+
+.profile-info {
+  padding: 0 4px;
+}
+
+.profile-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.profile-headline {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.3;
+}
+
+.profile-stats {
+  padding-top: 12px;
+  margin-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.stat-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.stat-count {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0a66c2;
+}
+
+.grow-item {
+  padding-top: 8px;
+}
+
+.grow-item .stat-label {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 600;
+}
+
+/* Sidebar Card */
+.sidebar-card {
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.sidebar-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-item-text {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.sidebar-item:hover .sidebar-item-text {
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.sidebar-item-count {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0a66c2;
+}
+
+/* Center Section - Header Card */
+.manage-network-header {
+  background: white;
+  border-radius: 8px;
+  padding: 16px 20px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  margin-bottom: 16px;
+}
+
+.manage-network-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+/* Center Section - Invitations Card */
+.invitations-card {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  overflow: hidden;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.invitation-count,
+.connection-count {
+  background-color: #0a66c2;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.invitation-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.invitation-item:last-child {
+  border-bottom: none;
+}
+
+.invitation-photo,
+.connection-photo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.invitation-info,
+.connection-info {
+  flex: 1;
+  min-width: 0;
+  padding-right: 12px;
+}
+
+.invitation-info h4,
+.connection-info h4,
+.suggestion-info h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.invitation-headline,
+.connection-headline,
+.suggestion-headline {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.3;
+}
+
+.invitation-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.accept-btn,
+.ignore-btn,
+.connect-btn,
+.message-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 16px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.accept-btn {
+  background: #0a66c2;
+  color: white;
+  border: none;
+}
+
+.accept-btn:hover {
+  background: #004182;
+}
+
+.ignore-btn {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.ignore-btn:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6);
+}
+
+/* Center Section - Connections Card */
+.connections-card {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  overflow: hidden;
+}
+
+.connection-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  gap: 12px;
+}
+
+.connection-item:last-child {
+  border-bottom: none;
+}
+
+.message-btn {
+  background-color: white;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  padding: 6px 12px;
+}
+
+.message-btn:hover {
+  background-color: rgba(10, 102, 194, 0.1);
+  box-shadow: inset 0 0 0 1px #0a66c2;
+}
+
+/* Right Sidebar - People You May Know */
+.suggestions-card {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 16px;
+}
+
+.suggestions-card h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.suggestion-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.suggestion-item:first-child {
+  padding-top: 0;
+}
+
+.suggestion-photo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.suggestion-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.suggestion-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+  margin: 0;
+}
+
+.suggestion-headline {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.3;
+}
+
+.suggestion-mutual {
+  margin: 4px 0 8px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.connect-btn {
+  background: white;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  padding: 6px 16px;
+  width: 100%;
+}
+
+.connect-btn:hover {
+  background-color: rgba(10, 102, 194, 0.1);
+  box-shadow: inset 0 0 0 1px #0a66c2;
+}
+
+/* Responsive Behavior */
+@media (max-width: 992px) {
+  .network-container {
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+  }
+  
+  .network-left {
+    display: none;
+  }
+  
+  .network-right {
+    display: none;
+  }
+  
+  .network-center {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .network-container {
+    grid-template-columns: 1fr;
+    padding: 0 12px;
+  }
+  
+  .network-left,
+  .network-right {
+    display: none;
+  }
+  
+  .network-center {
+    width: 100%;
+  }
+}

@@ -1,0 +1,113 @@
+.sidebar-right {
+  width: 320px;
+  margin-left: 24px;
+}
+
+/* LinkedIn-style card */
+.sidebar-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+
+.section-icon {
+  margin-right: 8px;
+  color: #0077b5;
+}
+
+.news-section h3,
+.jobs-section h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+/* News section styles */
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news-item {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.news-title {
+  display: block;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.news-title:hover {
+  text-decoration: underline;
+}
+
+.news-timestamp {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Job section styles */
+.jobs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.job-item {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.job-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.job-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.job-company {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.job-location {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.job-posted {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}

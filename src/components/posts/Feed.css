@@ -1,0 +1,48 @@
+body {
+  background-color: #f3f2ef;
+}
+
+.feed-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.feed-left {
+  position: sticky;
+  top: 72px;
+  align-self: start;
+}
+
+.feed-center {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feed-right {
+  position: sticky;
+  top: 72px;
+  align-self: start;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  font-size: 16px;
+  color: #666;
+}
+
+.no-posts {
+  text-align: center;
+  padding: 24px;
+  color: #666;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
